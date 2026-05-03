@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Phonebook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Phonebook Directory</h1>
+        
+        <div class="form-container">
+            <input type="hidden" id="contact-id">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <button id="save-btn" onclick="handleSave()">Add Contact</button>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search by name..." onkeyup="searchContacts()">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="contact-list">
+                </tbody>
+        </table>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
